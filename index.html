@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0b1220" />
+    <!-- El esqueleto se pide junto con el JS, no después. La versión debe ser MODELOS_VER (CuerpoGLTF.jsx). -->
+    <link rel="preload" as="fetch" fetchpriority="low" crossorigin="anonymous" href="%BASE_URL%models/esqueletico-2.glb?v=2026-12-28" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Crect x='13' y='7' width='6' height='18' rx='1' fill='%23ef4444'/%3E%3C/svg%3E" />
+    <title>CORPUS · Anatomía 3D — Atelier</title>
+    <meta name="description" content="Free 3D anatomy atlas with a quiz that shows no labels. Atlas de anatomía 3D gratuito, en español, inglés, francés y alemán." />
+    <style>
+      /* Se ve mientras baja el JavaScript; React lo reemplaza al montar. */
+      body { margin: 0; background: #0a0f1a }
+      #arranque { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font: 14px system-ui, sans-serif; color: #cbd5e1 }
+      #arranque b { font-size: 26px; letter-spacing: 1px; color: #fff }
+      #arranque i { width: 36px; height: 36px; border: 2px solid #ffffff33; border-top-color: #ef4444; border-radius: 50%; animation: giro 1s linear infinite }
+      @keyframes giro { to { transform: rotate(360deg) } }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="arranque"><b>CORPUS</b><i></i><span>3D anatomy · Anatomía 3D</span></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

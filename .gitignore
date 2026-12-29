@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-ssr
+.vite
+*.local
+.DS_Store
+# Scratch de assets: zips/glTF de Z-Anatomy extraídos + intermedios del pipeline (pesados)
+build/
+# Modelos pesados (GLB) — se sirven desde HG estático/CDN, no se versionan
+public/models/*.glb
+public/models/*.gltf
+public/models/*.bin
+
+# Fuentes de referencia fuera del build y del índice; modelos también en subcarpetas
+public/models/**/*.glb
+referencia_dental_scope/
+
+# Modo Espejo: runtime y modelo de MediaPipe (los genera scripts/preparar_mediapipe.mjs)
+public/mediapipe/
